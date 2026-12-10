@@ -1,0 +1,6 @@
+{
+  "name": "Zamar Legal Consult and Associates",
+  "description": "Legal services firm based in Akho, Irrua, Edo State, Nigeria offering litigation, corporate, property, employment, criminal defence, and advisory services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
